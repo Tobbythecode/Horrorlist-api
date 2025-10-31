@@ -1,0 +1,504 @@
+{
+	"info": {
+		"_postman_id": "b52cae87-0623-44c9-8edb-2d9b39d20d2d",
+		"name": "horrorlist",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49432644",
+		"_collection_link": "https://tobimation23-2508798.postman.co/workspace/webshop~e9ff9ddb-166c-4aeb-87dd-3d4742fd8cb7/collection/49432644-b52cae87-0623-44c9-8edb-2d9b39d20d2d?action=share&source=collection_link&creator=49432644"
+	},
+	"item": [
+		{
+			"name": "get producter",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"followOriginalHttpMethod": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "name",
+							"value": "super computer",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "very cool ",
+							"type": "text"
+						},
+						{
+							"key": "price",
+							"value": "20",
+							"type": "text"
+						},
+						{
+							"key": "year",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "pegi",
+							"value": "",
+							"type": "text"
+						},
+						{
+							"key": "review_rating",
+							"value": "",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://10.64.199.113/horrorlist/games/",
+					"protocol": "http",
+					"host": [
+						"10",
+						"64",
+						"199",
+						"113"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create products",
+			"protocolProfileBehavior": {
+				"followOriginalHttpMethod": true
+			},
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "NUN MASSACRE",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": " A letter has arrived at your house under mysterious circumstances... your daughter has fallen ill at her boarding school. As you make a trip to pick her up, a storm blows in and the road is blocked. You continue on foot through the woods and all hell soon breaks loose...\n\nHide from the PSYCHOPATHIC nun at all costs! She hungers for BLOOD and you are the next course! Nothing could prepare you for a NUN MASSACRE! Terrifying ps1 style stealth horror.",
+							"type": "text"
+						},
+						{
+							"key": "price",
+							"value": "5",
+							"type": "text"
+						},
+						{
+							"key": "year",
+							"value": "2018",
+							"type": "text"
+						},
+						{
+							"key": "img",
+							"value": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1758772827",
+							"type": "text"
+						},
+						{
+							"key": "pegi",
+							"value": "18",
+							"type": "text"
+						},
+						{
+							"key": "review_rating",
+							"value": "9",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://10.64.199.113/horrorlist/games/",
+					"protocol": "http",
+					"host": [
+						"10",
+						"64",
+						"199",
+						"113"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "replace product",
+			"protocolProfileBehavior": {
+				"followOriginalHttpMethod": true
+			},
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "name",
+							"value": "Dead By Daylight",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "Trapped forever in a realm of eldritch evil where even death is not an escape, four determined Survivors face a bloodthirsty Killer in a vicious game of nerve and wits. Pick a side and step into a world of tension and terror with horror gaming's best asymmetrical multiplayer.",
+							"type": "text"
+						},
+						{
+							"key": "price",
+							"value": "20",
+							"type": "text"
+						},
+						{
+							"key": "year",
+							"value": "2016",
+							"type": "text"
+						},
+						{
+							"key": "img",
+							"value": "blue.jpg",
+							"type": "text"
+						},
+						{
+							"key": "pegi",
+							"value": "18",
+							"type": "text"
+						},
+						{
+							"key": "review_rating",
+							"value": "9",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://10.64.199.113/horrorlist/games?id=10",
+					"protocol": "http",
+					"host": [
+						"10",
+						"64",
+						"199",
+						"113"
+					],
+					"path": [
+						"horrorlist",
+						"games"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete product",
+			"protocolProfileBehavior": {
+				"followOriginalHttpMethod": true
+			},
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "id",
+							"value": "22",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://10.64.199.113/horrorlist/games/22",
+					"protocol": "http",
+					"host": [
+						"10",
+						"64",
+						"199",
+						"113"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						"22"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get single product",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"followOriginalHttpMethod": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "http://10.64.199.113/horrorlist/games/?id=5",
+					"protocol": "http",
+					"host": [
+						"10",
+						"64",
+						"199",
+						"113"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						""
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "5"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get characters",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost/horrorlist/games/13/characters",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						"13",
+						"characters"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create characters",
+			"protocolProfileBehavior": {
+				"followOriginalHttpMethod": true
+			},
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "game_id",
+							"value": "1",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "name",
+							"value": "Nick",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "Nicolas, or Nick is one of the four playable Survivors in Left 4 Dead 2. He is a gambler with a shady―even violent―past. He seems reluctant to be a part of the group at all and takes the role of \"the complainer\", finding fault in other people's plans, the increasingly sorry state of his once-fine suit and his teammates' character flaws, as he judges them. This makes him difficult for the others to get along with at first, but that changes as time goes by, as he learns to trust them and proves himself a valuable part of the team.",
+							"type": "text"
+						},
+						{
+							"key": "story",
+							"value": "A lifetime of drifting from city to city, finding back-alley card games and trying to stay out of jail has taught Nick two valuable lessons: Don’t trust anyone, and look out for number one.\nHe’d come down to Savannah looking for some gullible fish on the riverboat gambling cruise circuit. Instead he found a city about to be engulfed by infection. Now he finds himself forced together with three complete strangers in a fragile alliance that goes against every instinct he lives by. But he’s going to have to learn to trust them if he wants to survive.\n\n",
+							"type": "text"
+						},
+						{
+							"key": "apperance",
+							"value": "Nick from L4D2 has a distinctive appearance: he wears an unbuttoned white suit over a blue shirt, which he claims is very expensive. His look is further characterized by multiple rings on his fingers, a lipstick smudge on his collar, and a hickey on his neck, suggesting a womanizing past. He is also notable for his slicked-back hair and is often seen with various weapons.",
+							"type": "text"
+						},
+						{
+							"key": "abilities",
+							"value": "Skilled gunman\nWeapon proficiency\nSurvival skills\nImmune to the virus\n",
+							"type": "text"
+						},
+						{
+							"key": "img_id",
+							"value": "13",
+							"type": "text"
+						},
+						{
+							"key": "trivia",
+							"value": "He is 23 years old, making him the youngest survivor in the Left 4 Dead 2 group.\n\n",
+							"type": "text"
+						},
+						{
+							"key": "role",
+							"value": "Protagonist",
+							"type": "text"
+						},
+						{
+							"key": "abilities",
+							"value": "",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://10.64.199.113/horrorlist/games/21/characters",
+					"protocol": "http",
+					"host": [
+						"10",
+						"64",
+						"199",
+						"113"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						"21",
+						"characters"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Replace characters",
+			"protocolProfileBehavior": {
+				"followOriginalHttpMethod": true
+			},
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "Necromorph",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "Necromorphs are reanimated corpses and other dead tissue reshaped into horrific new forms by a recombinant infection derived from a genetic code etched into and transmitted by the Markers.The resulting creatures are extremely aggressive and will attack any living organism on sight”",
+							"type": "text"
+						},
+						{
+							"key": "story",
+							"value": "The sole purpose of all Necromorphs is to acquire more corpses to convert and spread the infection. They are believed to be the heralds of humanity's ascension by certain Unitologists and individuals suffering from Marker Dementia, but on a more practical level, they are the extremely dangerous and wildly unpredictable result of dead tissue being exposed to the Markers' electromagnetic signals",
+							"type": "text"
+						},
+						{
+							"key": "apperance",
+							"value": "Necromorph appearance varies greatly by type but generally features a grotesque, reanimated form with reconfigured, mutated human remains. Common elements include sharp bone blades for limbs, exposed and broken skeletal structures, stretched skin, and horrific details like elongated jaws or exposed torsos. Different types, such as Slashers, Feeders, and Tormentors, have unique forms like manta-ray-like creatures or gigantic, armor-plated figures.\n",
+							"type": "text"
+						},
+						{
+							"key": "abilities",
+							"value": "Immense strength\nHigh mobility\nChainsaw usage\nRuthlessness\nImmense durability\nImmense endurance\nHigh stamina\nHigh speed\nQuick reflexes\nImpressive pain tolerance\nButchery\nMelee proficiency\nHand-to-hand combat\nIntimidation\nUnpredictability\nMurder methodology\nTorture methodology\n",
+							"type": "text"
+						},
+						{
+							"key": "trivia",
+							"value": "The late murderer and graverobber Ed Gein, who wore a mask and clothes that he made out of human skin, was reportedly the inspiration for the character. Gein also inspired Norman Bates, Buffalo Bill, and Garland Greene.\n",
+							"type": "text"
+						},
+						{
+							"key": "role",
+							"value": "Antagonist",
+							"type": "text"
+						},
+						{
+							"key": "img_id",
+							"value": "6",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://10.64.199.113/horrorlist/games/11/characters/6",
+					"protocol": "http",
+					"host": [
+						"10",
+						"64",
+						"199",
+						"113"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						"11",
+						"characters",
+						"6"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete character",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "http://localhost/horrorlist/games/5/characters/12",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"path": [
+						"horrorlist",
+						"games",
+						"5",
+						"characters",
+						"12"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get single character",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
